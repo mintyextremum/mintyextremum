@@ -128,23 +128,6 @@ Progress ▰▰▰▱▱▱▱▱▱▱  30%
 
 ---
 
-## 📊 Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mintyextremum&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=00000000"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mintyextremum&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&langs_count=8"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mintyextremum&theme=tokyonight&hide_border=true&background=00000000"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mintyextremum&theme=tokyo-night&hide_border=true&bg_color=00000000&color=58A6FF&line=58A6FF&point=ffffff&area=true"/>
-</p>
-
----
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2c5364,50:203a43,100:0f2027"/>
 </p>
