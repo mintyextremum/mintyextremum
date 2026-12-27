@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3600&pause=1200&color=58A6FF&center=true&vCenter=true&width=480&height=28&lines=Resilient+backend+infrastructure;Anti-DDoS+%26+anti-abuse+systems;Protocol+design+%26+network+research" alt="" />
 
-# MintyExtremum
+# StarfallDEV
 
 `backend` &nbsp;·&nbsp; `security` &nbsp;·&nbsp; `network protocols`
 
@@ -43,7 +43,7 @@ that make life easier for developers.
 
 ```console
 $ whoami
-mintyextremum — backend · security · network protocols
+StarfallDEV — backend · security · network protocols
 
 $ cat ~/.config/principles
 1. assume every packet is hostile
