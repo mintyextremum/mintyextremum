@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:421C29,100:9B2635&height=220&section=header&text=Nurbol%20Ibraev&fontSize=48&fontColor=F0F3F6&fontAlignY=37&desc=VOID%20%2F%20Independent%20Developer&descAlignY=59&descSize=16" alt="Nurbol Ibraev" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:421C29,100:9B2635&height=220&section=header&text=Nurbol%20Ibraev&fontSize=48&fontColor=F0F3F6&fontAlignY=37&desc=VOID%20%2F%20Independent%20Developer&descAlignY=59&descSize=16" alt="StarfallDEV" />
 
 <a href="https://github.com/mintyextremum"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1200&color=C65D70&center=true&vCenter=true&width=700&lines=Cybersecurity+%26+Systems+Engineering;Building+Panther+Security;Hardware-backed+trust+%26+defensive+research;Security+is+a+design+constraint." alt="Engineering focus" /></a>
 
